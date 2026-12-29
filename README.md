@@ -9,11 +9,11 @@
 
 # Screenshots
 
-![Expense List Screen](assets/images/Screenshot_20261229-182243.jpg)
-![Add Expense Screen](assets/images/Screenshot_20261229-182255.jpg)
-![Edit Expense Screen](assets/images/Screenshot_20261229-182302.jpg)
-![Summary Screen](assets/images/Screenshot_20261229-182310.jpg)
-![Expense List Screen(Filtered)](assets/images/Screenshot_20261229-182326.jpg)
+<img src="assets/images/Screenshot_20261229-182243.jpg" width="250" alt="Expense List Screen">
+<img src="Add Expense Screen" width="250" alt="assets/images/Screenshot_20261229-182255.jpg">
+<img src="Edit Expense Screen" width="250" alt="assets/images/Screenshot_20261229-182302.jpg">
+<img src="Summary Screen" width="250" alt="assets/images/Screenshot_20261229-182310.jpg">
+<img src="Expense List Screen(Filtered)" width="250" alt="assets/images/Screenshot_20261229-182326.jpg">
 
 # Widgets and Concepts Used
 
