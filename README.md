@@ -10,10 +10,10 @@
 # Screenshots
 
 <img src="assets/images/Screenshot_20261229-182243.jpg" width="250" alt="Expense List Screen">
-<img src="Add Expense Screen" width="250" alt="assets/images/Screenshot_20261229-182255.jpg">
-<img src="Edit Expense Screen" width="250" alt="assets/images/Screenshot_20261229-182302.jpg">
-<img src="Summary Screen" width="250" alt="assets/images/Screenshot_20261229-182310.jpg">
-<img src="Expense List Screen(Filtered)" width="250" alt="assets/images/Screenshot_20261229-182326.jpg">
+<img src="assets/images/Screenshot_20261229-182255.jpg" width="250" alt="Add Expense Screen">
+<img src="assets/images/Screenshot_20261229-182302.jpg" width="250" alt="Edit Expense Screen">
+<img src="assets/images/Screenshot_20261229-182310.jpg" width="250" alt="Summary Screen">
+<img src="assets/images/Screenshot_20261229-182326.jpg" width="250" alt="Expense List Screen(Filtered)">
 
 # Widgets and Concepts Used
 
